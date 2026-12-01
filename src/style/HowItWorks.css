@@ -1,0 +1,314 @@
+
+.how-it-works {
+  width: 100%;
+  padding: 85px 0 75px;
+  background: #f1e8f7;
+  color: #25152f;
+}
+
+.how-container {
+  width: 82%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.how-heading {
+  text-align: center;
+  margin-bottom: 65px;
+}
+
+.how-heading > p {
+  color: #8952b5;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 1.5px;
+  margin-bottom: 3px;
+}
+
+.how-heading h2 {
+  color: #25152f;
+  font-size: 23px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.how-heading span {
+  display: block;
+  color: #81758d;
+  font-size: 17px;
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+/* STEPS GRID */
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+}
+
+/* STEP CARD */
+
+.step-card {
+  position: relative;
+  min-height: 340px;
+  padding: 40px 27px 30px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 20px;
+
+  box-shadow: 0 12px 35px rgba(65, 38, 83, 0.06);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.step-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 40px rgba(65, 38, 83, 0.12);
+}
+
+/* NUMBER BADGE */
+
+.step-number {
+  position: absolute;
+  top: 18px;
+  right: 19px;
+
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: #25152f;
+  color: #e9b94e;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  box-shadow: 0 6px 15px rgba(37, 21, 47, 0.18);
+}
+
+/* ICON CIRCLE */
+
+.step-icon {
+  width: 102px;
+  height: 102px;
+  padding: 6px;
+  margin-bottom: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #f0d9b8;
+  border-radius: 50%;
+}
+
+.step-icon-inner {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: #f0e5f6;
+  color: #7038ad;
+
+  transition:
+    transform 0.35s ease,
+    background 0.35s ease;
+}
+
+.step-icon-inner svg {
+  width: 30px;
+  height: 30px;
+  color: #7038ad;
+}
+
+.step-card:hover .step-icon-inner {
+  transform: scale(1.08);
+  background: #e8d8f2;
+}
+
+/* CARD CONTENT */
+
+.step-card h3 {
+  color: #25152f;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.35;
+  margin-bottom: 12px;
+}
+
+.step-card > p {
+  max-width: 290px;
+  color: #81758d;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+/* CONNECTING ARROWS */
+
+.step-arrow {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  right: -27px;
+  transform: translateY(-50%);
+
+  width: 50px;
+  height: 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #efd8b8;
+  border-radius: 50%;
+  background: #f1e8f7;
+  color: #d2a342;
+
+  font-size: 24px;
+  font-weight: 500;
+}
+
+/* BOTTOM BENEFITS */
+
+.how-benefits {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 35px;
+
+  margin-top: 58px;
+}
+
+.how-benefits span {
+  color: #8661a0;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+  .how-container {
+    width: 90%;
+  }
+
+  .steps-grid {
+    gap: 22px;
+  }
+
+  .step-card {
+    padding: 35px 18px 28px;
+    min-height: 350px;
+  }
+
+  .step-card h3 {
+    font-size: 19px;
+  }
+
+  .step-card > p {
+    font-size: 13px;
+  }
+
+  .step-arrow {
+    width: 42px;
+    height: 42px;
+    right: -22px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .how-it-works {
+    padding: 65px 0;
+  }
+
+  .how-container {
+    width: 90%;
+  }
+
+  .how-heading {
+    margin-bottom: 40px;
+  }
+
+  .how-heading > p {
+    font-size: 13px;
+  }
+
+  .how-heading h2 {
+    font-size: 21px;
+    line-height: 1.5;
+  }
+
+  .how-heading span {
+    font-size: 14px;
+  }
+
+  .steps-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .step-card {
+    min-height: 300px;
+    padding: 35px 25px;
+  }
+
+  .step-card h3 {
+    font-size: 21px;
+  }
+
+  .step-card > p {
+    font-size: 14px;
+  }
+
+  .step-arrow {
+    display: none;
+  }
+
+  .how-benefits {
+    gap: 15px 25px;
+    margin-top: 38px;
+  }
+
+  .how-benefits span {
+    font-size: 11px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .step-card,
+  .step-icon-inner {
+    transition: none;
+  }
+
+  .step-card:hover,
+  .step-card:hover .step-icon-inner {
+    transform: none;
+  }
+}

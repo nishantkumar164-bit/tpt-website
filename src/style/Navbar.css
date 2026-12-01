@@ -1,0 +1,238 @@
+
+/* ==============================
+   HEADER
+================================ */
+
+.site-header {
+  width: 100%;
+  height: 94px;
+  background: #0d071b;
+  border-bottom: 1px solid rgba(213, 169, 77, 0.18);
+
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.navbar-container {
+  width: 88%;
+  max-width: 1650px;
+  height: 100%;
+  margin: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ==============================
+   BRAND
+================================ */
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.brand-moon {
+  color: #e7bb55;
+  font-size: 52px;
+  line-height: 1;
+  transform: rotate(-15deg);
+}
+
+.brand-text h2 {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 21px;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+.brand-text p {
+  margin: 14px 0 0;
+  color: #bcb2ca;
+  font-size: 10px;
+  letter-spacing: 0.2px;
+}
+
+/* ==============================
+   DESKTOP NAVIGATION
+================================ */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #e8bd59;
+}
+
+/* ==============================
+   BOOK BUTTON
+================================ */
+
+.nav-book-btn {
+  min-width: 116px;
+  padding: 16px 25px;
+  border: 1px solid #d9ad4c;
+  border-radius: 40px;
+  background: #6531a5;
+  color: #ffffff;
+  text-decoration: none;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.nav-book-btn:hover {
+  background: #7941bc;
+  transform: translateY(-2px);
+}
+
+.mobile-book-btn {
+  display: none;
+}
+
+/* ==============================
+   HAMBURGER BUTTON
+================================ */
+
+.hamburger-btn {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #e7bb55;
+  font-size: 25px;
+  cursor: pointer;
+  padding: 8px;
+}
+
+/* ==============================
+   MOBILE NAVIGATION
+================================ */
+
+@media (max-width: 768px) {
+
+  .site-header {
+    height: 80px;
+  }
+
+  .navbar-container {
+    width: 92%;
+    height: 80px;
+    position: relative;
+  }
+
+  /* Brand */
+
+  .brand {
+    gap: 9px;
+  }
+
+  .brand-moon {
+    font-size: 42px;
+  }
+
+  .brand-text h2 {
+    font-size: 16px;
+  }
+
+  .brand-text p {
+    font-size: 9px;
+    margin-top: 7px;
+  }
+
+  /* Hide desktop button */
+
+  .desktop-book-btn {
+    display: none;
+  }
+
+  /* Show hamburger */
+
+  .hamburger-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1002;
+  }
+
+  /* Dropdown menu */
+
+  .nav-links {
+    display: none;
+
+    position: absolute;
+    top: 80px;
+    left: -4.35%;
+    width: 108.7%;
+
+    padding: 24px 0;
+    background: #0d071b;
+    border-top: 1px solid rgba(213, 169, 77, 0.18);
+    border-bottom: 1px solid rgba(213, 169, 77, 0.25);
+
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+
+    z-index: 1001;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .nav-links a:hover {
+    color: #e8bd59;
+  }
+
+  /* Mobile booking button */
+
+  .mobile-book-btn {
+    display: block;
+    min-width: 140px;
+    padding: 12px 20px;
+    margin-top: 3px;
+  }
+}
+
+/* ==============================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 380px) {
+
+  .brand-text h2 {
+    font-size: 14px;
+  }
+
+  .brand-moon {
+    font-size: 38px;
+  }
+
+}

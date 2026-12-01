@@ -1,0 +1,406 @@
+
+.reader-intro {
+  width: 100%;
+  padding: 85px 0;
+  background:
+    radial-gradient(
+      circle at 15% 45%,
+      rgba(87, 48, 120, 0.20),
+      transparent 38%
+    ),
+    #120b20;
+
+  color: #ffffff;
+}
+
+.reader-container {
+  width: 82%;
+  max-width: 1220px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 70px;
+}
+
+/* LEFT IMAGE - PREMIUM FLOATING EFFECT */
+
+.reader-image-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 465px;
+  justify-self: center;
+  isolation: isolate;
+
+  overflow: visible;
+  border-radius: 23px;
+  border: 1px solid rgba(226, 185, 107, 0.35);
+
+  box-shadow:
+    0 20px 55px rgba(0, 0, 0, 0.30),
+    0 0 25px rgba(167, 113, 203, 0.12);
+
+  animation: readerFloat 5s ease-in-out infinite;
+
+  transition:
+    transform 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+/* PURPLE AND GOLDEN GLOW */
+
+.reader-image-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: -20px;
+  z-index: -1;
+
+  border-radius: 35px;
+
+  background: radial-gradient(
+    ellipse at center,
+    rgba(145, 82, 190, 0.30),
+    rgba(225, 180, 94, 0.16) 45%,
+    transparent 75%
+  );
+
+  filter: blur(30px);
+  opacity: 0.7;
+
+  animation: readerGlow 4s ease-in-out infinite;
+}
+
+/* IMAGE */
+
+.reader-image {
+  position: relative;
+  display: block;
+
+  width: 100%;
+  height: 560px;
+
+  object-fit: cover;
+  object-position: center top;
+
+  border-radius: 23px;
+
+  transition:
+    transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1),
+    filter 0.6s ease;
+}
+
+/* HOVER - RAISED TOWARDS USER */
+
+.reader-image-wrapper:hover {
+  animation-play-state: paused;
+
+  transform: translateY(-8px) scale(1.025);
+
+  box-shadow:
+    0 35px 75px rgba(0, 0, 0, 0.45),
+    0 0 40px rgba(190, 135, 220, 0.22);
+}
+
+.reader-image-wrapper:hover .reader-image {
+  transform: perspective(1000px) rotateY(-2deg);
+  filter: brightness(1.04);
+}
+
+/* FLOATING ANIMATION */
+
+@keyframes readerFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* GLOW ANIMATION */
+
+@keyframes readerGlow {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.96);
+  }
+
+  50% {
+    opacity: 0.85;
+    transform: scale(1.04);
+  }
+}
+
+/* RIGHT CONTENT */
+
+.reader-content {
+  width: 100%;
+  text-align: center;
+}
+
+.reader-eyebrow {
+  color: #e9b94e;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 24px;
+}
+
+.reader-content h2 {
+  color: #ffffff;
+  font-size: clamp(32px, 3.1vw, 49px);
+  font-weight: 500;
+  line-height: 1.35;
+  margin-bottom: 27px;
+}
+
+/* HIGHLIGHT TEXT */
+
+.reader-highlight {
+  max-width: 560px;
+  margin: 0 auto 22px;
+
+  color: #f2bd50;
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.75;
+}
+
+/* DESCRIPTION */
+
+.reader-description {
+  max-width: 580px;
+  margin: 0 auto 34px;
+
+  color: #ded5e8;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 2;
+}
+
+/* BENEFIT CARDS */
+
+.reader-benefits {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 29px;
+}
+
+.reader-benefit-card {
+  min-height: 110px;
+  padding: 16px 10px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(220, 180, 110, 0.20);
+  border-radius: 13px;
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.reader-benefit-card:hover {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(220, 180, 110, 0.45);
+  transform: translateY(-4px);
+}
+
+.reader-benefit-icon {
+  color: #efc15c;
+  font-size: 23px;
+  line-height: 1;
+}
+
+.reader-benefit-card p {
+  color: #eee7f5;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* CTA */
+
+.reader-cta {
+  display: flex;
+  justify-content: center;
+}
+
+.reader-book-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  padding: 16px 27px;
+  min-width: 295px;
+
+  border-radius: 50px;
+  background: #f2c45e;
+
+  color: #180d25;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.reader-book-btn:hover {
+  background: #ffcf6a;
+  transform: translateY(-3px);
+
+  box-shadow: 0 10px 30px rgba(242, 196, 94, 0.20);
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+  .reader-container {
+    width: 90%;
+    gap: 35px;
+  }
+
+  .reader-image {
+    height: 490px;
+  }
+
+  .reader-content h2 {
+    font-size: 34px;
+  }
+
+  .reader-highlight {
+    font-size: 16px;
+  }
+
+  .reader-description {
+    font-size: 14px;
+  }
+
+  .reader-benefits {
+    gap: 8px;
+  }
+
+  .reader-benefit-card p {
+    font-size: 11px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .reader-intro {
+    padding: 65px 0;
+  }
+
+  .reader-container {
+    width: 90%;
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+
+  .reader-image-wrapper {
+    max-width: 420px;
+  }
+
+  .reader-image {
+    width: 100%;
+    height: auto;
+    max-height: 560px;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+  }
+
+  .reader-content {
+    text-align: center;
+  }
+
+  .reader-eyebrow {
+    font-size: 12px;
+    margin-bottom: 17px;
+  }
+
+  .reader-content h2 {
+    font-size: clamp(29px, 7vw, 38px);
+    line-height: 1.4;
+    margin-bottom: 20px;
+  }
+
+  .reader-highlight {
+    font-size: 15px;
+    margin-bottom: 18px;
+  }
+
+  .reader-description {
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 28px;
+  }
+
+  .reader-benefits {
+    gap: 9px;
+  }
+
+  .reader-benefit-card {
+    min-height: 105px;
+    padding: 12px 6px;
+  }
+
+  .reader-benefit-card p {
+    font-size: 11px;
+  }
+
+  .reader-book-btn {
+    min-width: 260px;
+    font-size: 14px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .reader-benefits {
+    grid-template-columns: 1fr;
+  }
+
+  .reader-benefit-card {
+    min-height: 75px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .reader-image-wrapper,
+  .reader-image-wrapper::before {
+    animation: none;
+  }
+
+  .reader-image-wrapper,
+  .reader-image,
+  .reader-benefit-card,
+  .reader-book-btn {
+    transition: none;
+  }
+
+  .reader-image-wrapper:hover,
+  .reader-benefit-card:hover {
+    transform: none;
+  }
+
+  .reader-image-wrapper:hover .reader-image {
+    transform: none;
+  }
+}

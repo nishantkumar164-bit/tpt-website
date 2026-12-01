@@ -1,0 +1,264 @@
+
+.hero-section {
+  position: relative;
+  min-height: calc(100vh - 94px);
+  width: 100%;
+  display: flex;
+  align-items: center;
+  background-image: url("/images/hero.png");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(10, 5, 23, 0.28) 0%,
+    rgba(10, 5, 23, 0.12) 43%,
+    rgba(10, 5, 23, 0) 75%
+  );
+}
+
+.hero-container {
+  position: relative;
+  z-index: 1;
+  width: 86%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 75px 0;
+}
+
+.hero-content {
+  width: 48%;
+  max-width: 700px;
+  color: #ffffff;
+}
+
+/* EYEBROW */
+
+.hero-eyebrow {
+  margin: 0 0 24px;
+  color: #e9b943;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  line-height: 1.8;
+}
+
+/* MAIN HEADING */
+
+.hero-content h1 {
+  margin: 0;
+  color: #f3ca69;
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(52px, 5vw, 82px);
+  font-weight: 600;
+  line-height: 1.12;
+  text-shadow: 0 0 20px rgba(239, 188, 83, 0.25);
+}
+
+/* ANIMATED SUBTITLE */
+
+.hero-content h2 {
+  margin: 42px 0 30px;
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(32px, 3vw, 48px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.hero-animated-subtitle {
+  white-space: nowrap;
+  animation: subtitleFade 0.7s ease both;
+}
+
+@keyframes subtitleFade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* DESCRIPTION */
+
+.hero-description {
+  max-width: 650px;
+  margin: 0 0 36px;
+  color: #e8e0f0;
+  font-size: 17px;
+  line-height: 1.9;
+  text-align: center;
+}
+
+/* HERO BUTTON */
+
+.hero-book-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-width: 296px;
+  padding: 19px 30px;
+  border: 1px solid #e5b947;
+  border-radius: 50px;
+  background: #7439b5;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.hero-book-btn:hover {
+  background: #874bc9;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(116, 57, 181, 0.3);
+}
+
+/* BENEFITS */
+
+.hero-benefits {
+  display: flex;
+  align-items: flex-start;
+  gap: 42px;
+  margin-top: 48px;
+}
+
+.benefit-item {
+  min-width: 120px;
+  text-align: center;
+}
+
+.benefit-icon {
+  display: block;
+  margin-bottom: 12px;
+  color: #edc052;
+  font-size: 31px;
+  line-height: 1;
+}
+
+.benefit-item p {
+  margin: 0;
+  color: #eee8f5;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+  .hero-content {
+    width: 58%;
+  }
+
+  .hero-container {
+    width: 90%;
+  }
+
+  .hero-eyebrow {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .hero-benefits {
+    gap: 22px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 760px;
+    background-position: 62% center;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(10, 5, 23, 0.88) 0%,
+      rgba(10, 5, 23, 0.75) 60%,
+      rgba(10, 5, 23, 0.38) 100%
+    );
+  }
+
+  .hero-container {
+    width: 90%;
+    padding: 65px 0;
+  }
+
+  .hero-content {
+    width: 100%;
+    max-width: 550px;
+  }
+
+  .hero-eyebrow {
+    font-size: 10px;
+    letter-spacing: 1.8px;
+    margin-bottom: 20px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(43px, 11vw, 65px);
+  }
+
+  .hero-content h2 {
+    margin: 25px 0 20px;
+    font-size: 34px;
+  }
+
+  .hero-description {
+    text-align: left;
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .hero-book-btn {
+    min-width: 250px;
+    padding: 16px 24px;
+    font-size: 14px;
+  }
+
+  .hero-benefits {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 25px;
+    margin-top: 38px;
+  }
+
+  .benefit-item {
+    min-width: 95px;
+  }
+
+  .benefit-item p {
+    font-size: 11px;
+    white-space: normal;
+  }
+
+  .benefit-icon {
+    font-size: 27px;
+  }
+}
+
+@media (max-width: 420px) {
+  .hero-section {
+    min-height: 700px;
+  }
+
+  .hero-benefits {
+    gap: 15px;
+  }
+
+  .benefit-item {
+    min-width: 85px;
+  }
+}

@@ -1,0 +1,385 @@
+
+.booking-section {
+  width: 100%;
+  padding: 80px 0;
+  background: #f8f4ee;
+  color: #25152f;
+}
+
+.booking-container {
+  width: 88%;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+/* HEADING */
+
+.booking-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.booking-heading > p {
+  color: #8750ad;
+  font-size: 16px;
+  letter-spacing: 1.5px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.booking-heading h2 {
+  color: #25152f;
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.booking-heading span {
+  color: #81758d;
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+/* TWO COLUMN LAYOUT */
+
+.booking-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: stretch;
+}
+
+/* FORM CARD */
+
+.booking-form-card {
+  background: #ffffff;
+  border: 1px solid #eadcc9;
+  border-radius: 12px;
+  padding: 38px 35px;
+
+  box-shadow: 0 12px 35px rgba(48, 30, 44, 0.06);
+}
+
+.booking-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 24px;
+}
+
+.booking-field label {
+  color: #352440;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.booking-field input,
+.booking-field select,
+.booking-field textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ded0e9;
+  border-radius: 7px;
+  outline: none;
+
+  background: #ffffff;
+  color: #352440;
+
+  font-family: inherit;
+  font-size: 14px;
+
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.booking-field input,
+.booking-field select {
+  min-height: 50px;
+}
+
+.booking-field textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.booking-field input::placeholder,
+.booking-field textarea::placeholder {
+  color: #a398ae;
+}
+
+.booking-field input:focus,
+.booking-field select:focus,
+.booking-field textarea:focus {
+  border-color: #8750ad;
+  box-shadow: 0 0 0 3px rgba(135, 80, 173, 0.10);
+}
+
+/* SUBMIT BUTTON */
+
+.booking-submit-btn {
+  width: 100%;
+  padding: 16px;
+
+  border: none;
+  border-radius: 7px;
+
+  background: linear-gradient(110deg, #6733a5, #8540bd);
+  color: #ffffff;
+
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    opacity 0.3s ease;
+}
+
+.booking-submit-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(103, 51, 165, 0.20);
+}
+
+.booking-submit-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* ERROR */
+
+.booking-error {
+  color: #c0392b;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+/* RIGHT PANEL */
+
+.booking-info-panel {
+  position: relative;
+  min-height: 560px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+  border-radius: 12px;
+
+  background:
+    linear-gradient(
+      rgba(20, 9, 32, 0.75),
+      rgba(20, 9, 32, 0.86)
+    ),
+    url("/images/tarot-booking.png");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.booking-info-content {
+  position: relative;
+  z-index: 1;
+  max-width: 460px;
+  padding: 35px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.booking-info-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(240, 194, 96, 0.45);
+
+  color: #f2c45e;
+  font-size: 35px;
+}
+
+.booking-info-content h3 {
+  font-size: clamp(24px, 2.5vw, 32px);
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 18px;
+}
+
+.booking-info-content > p {
+  color: #e6ddea;
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.9;
+  margin-bottom: 28px;
+}
+
+.booking-info-benefits {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+}
+
+.booking-info-benefits span {
+  color: #f2c45e;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+/* SUCCESS STATE */
+
+.booking-success {
+  min-height: 450px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+.booking-success-icon {
+  width: 65px;
+  height: 65px;
+  margin-bottom: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: #e6f5e9;
+  color: #23934b;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.booking-success h3 {
+  color: #291833;
+  font-size: 23px;
+  margin-bottom: 14px;
+}
+
+.booking-success > p {
+  color: #81758d;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.booking-whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  width: 100%;
+  padding: 15px;
+
+  border-radius: 8px;
+  background: #20c66a;
+  color: #ffffff;
+
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+
+  transition: background 0.3s ease;
+}
+
+.booking-whatsapp-btn:hover {
+  background: #18ae5b;
+}
+
+.booking-whatsapp-btn svg {
+  font-size: 21px;
+}
+
+.booking-reset-btn {
+  margin-top: 18px;
+  padding: 8px;
+
+  border: none;
+  background: transparent;
+  color: #6733a5;
+
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .booking-container {
+    width: 90%;
+  }
+
+  .booking-layout {
+    gap: 22px;
+  }
+
+  .booking-form-card {
+    padding: 28px 22px;
+  }
+
+  .booking-info-panel {
+    min-height: 520px;
+  }
+
+  .booking-info-content {
+    padding: 25px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .booking-section {
+    padding: 60px 0;
+  }
+
+  .booking-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .booking-heading {
+    margin-bottom: 30px;
+  }
+
+  .booking-heading > p {
+    font-size: 13px;
+  }
+
+  .booking-heading span {
+    font-size: 13px;
+  }
+
+  .booking-form-card {
+    padding: 28px 20px;
+  }
+
+  .booking-info-panel {
+    min-height: 420px;
+  }
+
+  .booking-info-content h3 {
+    font-size: 25px;
+  }
+
+  .booking-info-content > p {
+    font-size: 14px;
+  }
+}
